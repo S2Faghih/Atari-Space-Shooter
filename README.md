@@ -24,7 +24,7 @@ Destroy enemies, avoid collisions, collect packages, and survive as long as poss
 - **Spaceship:** The main controllable object. It can move up, down, left, and right. Shots are fired from the top of the spaceship.
 - **Enemies:** There are four main types of enemies, each with unique behavior and damage.
 
-<img src="images/Gameplay.jpg" alt="Gameplay" width="400"/>
+<img src="images/Gameplay.JPG" alt="Gameplay" width="400"/>
 
 _Figure 1 – Gameplay plate_
 
@@ -52,7 +52,7 @@ _Figure 1 – Gameplay plate_
       <sub>Mine</sub>
     </td>
     <td align="center">
-      <img src="images/Suicidedrone.png" width="100"/><br>
+      <img src="images/SuicideDrone.png" width="100"/><br>
       <sub>Suicide Drone</sub>
     </td>
     <td align="center">
@@ -92,7 +92,7 @@ Player score is based on game duration and shown in real-time, with final score 
 Scores, date, time, and duration are saved in scores and records file.
 Players can view past game history in descending order.
 
-<img src="images/Records.jpg" alt="Records" width="400"/>
+<img src="images/Records.JPG" alt="Records" width="400"/>
 
 _Figure 3 – Scores and Records_
 
@@ -101,6 +101,6 @@ _Figure 3 – Scores and Records_
 The game has 4 levels: EASY, MEDIUM, HARD, and PROFESSIONAL.
 They differ in game speed, number of enemies, score rewards, health reduction, and other difficulty factors.
 
-<img src="images/levels.jpg" alt="Levels" width="400"/>
+<img src="images/levels.JPG" alt="Levels" width="400"/>
 
 _Figure 4 – Levels_
