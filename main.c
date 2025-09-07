@@ -164,8 +164,8 @@ void startMenu(int Selected_Item){
 
 int main(){
     int
-    newWidth=9,
-    newHeight=20;
+    newWidth=1,
+    newHeight=1;
     CONSOLE_FONT_INFOEX fontStructure={10};
     fontStructure.cbSize=sizeof(fontStructure);
     fontStructure.dwFontSize.X=newWidth;
