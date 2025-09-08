@@ -66,11 +66,11 @@ _Figure 1 – Gameplay plate_
   <tr>
     <td align="center">
       <img src="images/WeakBullet.png" width="100"/><br>
-      <sub>weak bullet</sub>
+      <sub>weakens bullet</sub>
     </td>
     <td align="center">
       <img src="images/PowerfullBullet.png" width="100"/><br>
-      <sub>powerful bullet</sub>
+      <sub>empowers bullet</sub>
     </td>
     <td align="center">
       <img src="images/Health.png" width="100"/><br>
